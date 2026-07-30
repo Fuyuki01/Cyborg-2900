@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c0a71oo2f025v"]
+
+[ext_resource type="Texture2D" uid="uid://da27quho7osei" path="res://Assets/Vagabond Idle/Idle1.png" id="1_3mqji"]
+[ext_resource type="Script" uid="uid://m6hl8bs5t1xt" path="res://player.gd" id="1_x4av3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_x4av3"]
+radius = 14.0
+height = 64.0
+
+[node name="Node2D" type="Node2D" unique_id=825906502]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1938100819]
+position = Vector2(241, 101)
+script = ExtResource("1_x4av3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=149379679]
+scale = Vector2(3, 3)
+texture = ExtResource("1_3mqji")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1365337687]
+position = Vector2(2, 3)
+shape = SubResource("CapsuleShape2D_x4av3")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1360091640]
