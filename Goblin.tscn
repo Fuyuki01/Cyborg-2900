@@ -144,22 +144,20 @@ script = ExtResource("1_2nd7v")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1427613734]
 position = Vector2(0, -7)
 sprite_frames = SubResource("SpriteFrames_rpqi1")
-animation = &"Idle"
+animation = &"Attack 1"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2039985073]
 position = Vector2(0, -2)
 shape = SubResource("CapsuleShape2D_hrxfi")
 
-[node name="Enter_area" type="Area2D" parent="." unique_id=1204677819]
-visible = false
+[node name="Enter_Area" type="Area2D" parent="." unique_id=1204677819]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Enter_area" unique_id=1080269683]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enter_Area" unique_id=1080269683]
 shape = SubResource("CircleShape2D_hrxfi")
 
-[node name="Exit_area" type="Area2D" parent="." unique_id=495843871]
-visible = false
+[node name="Exit_Area" type="Area2D" parent="." unique_id=495843871]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit_area" unique_id=404707186]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Exit_Area" unique_id=404707186]
 shape = SubResource("CircleShape2D_ktvxc")
 
 [node name="leftRay" type="RayCast2D" parent="." unique_id=644852119]
@@ -177,5 +175,3 @@ target_position = Vector2(3, 0)
 [node name="leftWallRay" type="RayCast2D" parent="." unique_id=1253636258]
 position = Vector2(-10, 0)
 target_position = Vector2(-3, 0)
-
-[connection signal="body_entered" from="Enter_area" to="." method="_on_enter_area_body_entered"]

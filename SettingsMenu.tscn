@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b72du4kjkb0hp"]
+
+[ext_resource type="Script" uid="uid://dwsbi1e1ynd47" path="res://Scripts/settings_menu.gd" id="1_jttlj"]
+[ext_resource type="FontFile" uid="uid://b355bgkxcmydg" path="res://Fonts/MinimalPixelFont.ttf" id="1_svoao"]
+
+[node name="SettingsMenu" type="Node2D" unique_id=2012938919]
+script = ExtResource("1_jttlj")
+
+[node name="Button_Manager" type="Control" parent="." unique_id=1427142948]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Return" type="Button" parent="Button_Manager" unique_id=906712910]
+layout_mode = 0
+offset_left = 1311.0
+offset_top = 800.0
+offset_right = 1594.0
+offset_bottom = 853.0
+theme_override_colors/font_hover_color = Color(0.90588236, 0.99215686, 0.70980394, 1)
+theme_override_fonts/font = ExtResource("1_svoao")
+theme_override_font_sizes/font_size = 56
+text = "RETURN"
+
+[connection signal="pressed" from="Button_Manager/Return" to="." method="_on_return_pressed"]

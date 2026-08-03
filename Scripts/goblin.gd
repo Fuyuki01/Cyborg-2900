@@ -14,7 +14,6 @@ func _ready() -> void:
 		dir = 1
 	goblin_animation_node.flip_h = false if dir == 1 else true
 
-
 func _physics_process(delta: float) -> void: 
 	wall_and_floor_check(delta)
 	apply_gravity(delta)
@@ -34,7 +33,6 @@ func wall_and_floor_check(delta: float) -> void:
 	
 	velocity.x = lerp(velocity.x, dir * goblin_speed, 10.0*delta)
 
-
 func apply_gravity(delta: float) -> void:
 	if not is_on_floor():
 		velocity.y += gravity * delta
@@ -45,7 +43,6 @@ func wait_dir_change(desired_dir: int) -> void:
 
 func update_state() -> void:
 	pass
-
 
 func update_animation() ->void:
 	match current_state:

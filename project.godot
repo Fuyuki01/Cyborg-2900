@@ -13,10 +13,15 @@ xconfig_version=5
 [application]
 
 config/name="Cyborg 2900"
-run/main_scene="uid://c0a71oo2f025v"
+run/main_scene="uid://v2d34r6ntlvm"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 <<<<<<<HEADrun/main_scene="uid://c0a71oo2f025v"
+
+[display]
+
+window/size/viewport_width=2916
+window/size/viewport_height=1640
 
 [input]
 
