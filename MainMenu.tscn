@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://v2d34r6ntlvm"]
+
+[node name="MainMenu" type="Node2D" unique_id=1102872655]
+
+[node name="Control" type="Control" parent="." unique_id=251059465]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
