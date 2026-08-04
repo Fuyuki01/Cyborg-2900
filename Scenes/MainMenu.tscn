@@ -1,16 +1,16 @@
 [gd_scene format=3 uid="uid://v2d34r6ntlvm"]
 
-[ext_resource type="Script" uid="uid://hfpw7pk4t0w5" path="res://Scripts/main_menu.gd" id="1_eiy7p"]
-[ext_resource type="FontFile" uid="uid://b355bgkxcmydg" path="res://Fonts/MinimalPixelFont.ttf" id="1_i26rj"]
-[ext_resource type="Texture2D" uid="uid://cqjkqv8ripals" path="res://Assets/The DUel RED.png" id="3_h7a2f"]
+[ext_resource type="Script" uid="uid://hfpw7pk4t0w5" path="res://Scripts/main_menu.gd" id="1_8saeu"]
+[ext_resource type="Texture2D" uid="uid://cqjkqv8ripals" path="res://Assets/The DUel RED.png" id="2_ghw46"]
+[ext_resource type="FontFile" uid="uid://b355bgkxcmydg" path="res://Fonts/MinimalPixelFont.ttf" id="3_df05h"]
 
 [node name="MainMenu" type="Node2D" unique_id=1102872655]
-script = ExtResource("1_eiy7p")
+script = ExtResource("1_8saeu")
 
 [node name="MainMenuBackground" type="Sprite2D" parent="." unique_id=241247846]
 position = Vector2(1449, 1065.4999)
 scale = Vector2(1.9049478, 1.1944901)
-texture = ExtResource("3_h7a2f")
+texture = ExtResource("2_ghw46")
 
 [node name="Button_Manager" type="Control" parent="." unique_id=251059465]
 layout_mode = 3
@@ -25,7 +25,7 @@ offset_top = 589.0
 offset_right = 1594.0
 offset_bottom = 642.0
 theme_override_colors/font_hover_color = Color(0.90588236, 0.99215686, 0.70980394, 1)
-theme_override_fonts/font = ExtResource("1_i26rj")
+theme_override_fonts/font = ExtResource("3_df05h")
 theme_override_font_sizes/font_size = 56
 text = "START
 "
@@ -37,7 +37,7 @@ offset_top = 694.0
 offset_right = 1594.0
 offset_bottom = 747.0
 theme_override_colors/font_hover_color = Color(0.90588236, 0.99215686, 0.70980394, 1)
-theme_override_fonts/font = ExtResource("1_i26rj")
+theme_override_fonts/font = ExtResource("3_df05h")
 theme_override_font_sizes/font_size = 56
 text = "SETTINGS
 "
@@ -49,7 +49,7 @@ offset_top = 800.0
 offset_right = 1594.0
 offset_bottom = 853.0
 theme_override_colors/font_hover_color = Color(0.90588236, 0.99215686, 0.70980394, 1)
-theme_override_fonts/font = ExtResource("1_i26rj")
+theme_override_fonts/font = ExtResource("3_df05h")
 theme_override_font_sizes/font_size = 56
 text = "EXIT"
 

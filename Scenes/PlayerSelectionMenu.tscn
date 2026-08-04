@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dtrvaj5ycpoep"]
+
+[ext_resource type="Script" uid="uid://cshllx4sinm3c" path="res://Scripts/player_selection_menu.gd" id="1_d17gf"]
+[ext_resource type="Texture2D" uid="uid://da27quho7osei" path="res://Assets/Vagabond Idle/Idle1.png" id="2_rpyl1"]
+[ext_resource type="Texture2D" uid="uid://dy32qqtnwdo50" path="res://Assets/Swordsman/Swordsman.tres" id="3_70eax"]
+
+[node name="PlayerSelectionScene" type="Node2D" unique_id=574799940]
+script = ExtResource("1_d17gf")
+
+[node name="Buton_Manager" type="Control" parent="." unique_id=467062242]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Vagabond" type="TextureButton" parent="Buton_Manager" unique_id=120421446]
+layout_mode = 0
+offset_left = 913.0
+offset_top = 606.0
+offset_right = 929.0
+offset_bottom = 629.0
+scale = Vector2(16, 16)
+texture_normal = ExtResource("2_rpyl1")
+
+[node name="Swordsman" type="TextureButton" parent="Buton_Manager" unique_id=1331663027]
+layout_mode = 0
+offset_left = 1631.0001
+offset_top = 390.0
+offset_right = 1695.0001
+offset_bottom = 454.0
+scale = Vector2(10, 10)
+texture_normal = ExtResource("3_70eax")
+
+[connection signal="pressed" from="Buton_Manager/Vagabond" to="." method="_on_vagabond_pressed"]
+[connection signal="pressed" from="Buton_Manager/Swordsman" to="." method="_on_swordsman_pressed"]

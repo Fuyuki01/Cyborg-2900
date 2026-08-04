@@ -3,16 +3,22 @@ extends CharacterBody2D
 @export var goblin_speed: float = 300
 @export var gravity: float = goblin_speed * 2
 @onready var goblin_animation_node: AnimatedSprite2D = $AnimatedSprite2D
-@onready var player_node: CharacterBody2D = get_parent().get_node("Player")
+@onready var player_node: CharacterBody2D
 @export_range(-1, 1) var dir: int = 1
 
 enum State{IDLE}
 var current_state: State = State.IDLE
 
 func _ready() -> void:
+	if get_parent().get_node("Player"):
+		player_node = get_parent().get_node("Player")
+	else:
+		player_node = get_parent().get_node("Player2")
+	
 	if dir == 0:
 		dir = 1
 	goblin_animation_node.flip_h = false if dir == 1 else true
+	
 
 func _physics_process(delta: float) -> void: 
 	wall_and_floor_check(delta)
@@ -48,7 +54,7 @@ func update_animation() ->void:
 	match current_state:
 		State.IDLE: goblin_animation_node.play("Idle")
 
-
+#
 #func _on_enter_area_body_entered(body: Node2D) -> void:
 	#if body == player_node:
 		#get_tree().call_deferred("reload_current_scene")

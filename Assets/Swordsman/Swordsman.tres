@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://dy32qqtnwdo50"]
+
+[ext_resource type="Texture2D" uid="uid://bqn8vlg82aho0" path="res://Assets/Swordsman/Swordsman_Idle.png" id="1_pusf8"]
+
+[resource]
+atlas = ExtResource("1_pusf8")
+region = Rect2(0, 0, 64, 64)

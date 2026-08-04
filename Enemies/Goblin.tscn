@@ -151,11 +151,13 @@ position = Vector2(0, -2)
 shape = SubResource("CapsuleShape2D_hrxfi")
 
 [node name="Enter_Area" type="Area2D" parent="." unique_id=1204677819]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Enter_Area" unique_id=1080269683]
 shape = SubResource("CircleShape2D_hrxfi")
 
 [node name="Exit_Area" type="Area2D" parent="." unique_id=495843871]
+visible = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Exit_Area" unique_id=404707186]
 shape = SubResource("CircleShape2D_ktvxc")
@@ -175,3 +177,5 @@ target_position = Vector2(3, 0)
 [node name="leftWallRay" type="RayCast2D" parent="." unique_id=1253636258]
 position = Vector2(-10, 0)
 target_position = Vector2(-3, 0)
+
+[connection signal="body_entered" from="Enter_Area" to="." method="_on_enter_area_body_entered"]

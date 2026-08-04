@@ -212,7 +212,6 @@ script = ExtResource("1_hqtel")
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_uxrcv")
 animation = &"Run"
-frame_progress = 0.85516745
 
 [node name="AttackAnimation" type="AnimatedSprite2D" parent="Node2D" unique_id=885553914]
 visible = false

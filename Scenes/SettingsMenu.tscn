@@ -2,9 +2,15 @@
 
 [ext_resource type="Script" uid="uid://dwsbi1e1ynd47" path="res://Scripts/settings_menu.gd" id="1_jttlj"]
 [ext_resource type="FontFile" uid="uid://b355bgkxcmydg" path="res://Fonts/MinimalPixelFont.ttf" id="1_svoao"]
+[ext_resource type="Texture2D" uid="uid://cpf3d16b662rj" path="res://Assets/Beauty Potion.png" id="2_im545"]
 
 [node name="SettingsMenu" type="Node2D" unique_id=2012938919]
 script = ExtResource("1_jttlj")
+
+[node name="BeautyPotion" type="Sprite2D" parent="." unique_id=577709250]
+position = Vector2(1459, 819)
+scale = Vector2(1.1394532, 1.1402777)
+texture = ExtResource("2_im545")
 
 [node name="Button_Manager" type="Control" parent="." unique_id=1427142948]
 layout_mode = 3

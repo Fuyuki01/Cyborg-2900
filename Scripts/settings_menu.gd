@@ -10,4 +10,4 @@ func _process(delta: float) -> void:
 
 
 func _on_return_pressed() -> void:
-	get_tree().change_scene_to_file("res://MainMenu.tscn")
+	get_tree().change_scene_to_file("res://Scenes/MainMenu.tscn")
