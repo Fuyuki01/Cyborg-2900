@@ -10,7 +10,7 @@ enum State{IDLE}
 var current_state: State = State.IDLE
 
 func _ready() -> void:
-	if get_parent().get_node("Player"):
+	if GameData.character_selected == 0:
 		player_node = get_parent().get_node("Player")
 	else:
 		player_node = get_parent().get_node("Player2")

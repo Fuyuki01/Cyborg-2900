@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://hfpw7pk4t0w5" path="res://Scripts/main_menu.gd" id="1_8saeu"]
 [ext_resource type="Texture2D" uid="uid://cqjkqv8ripals" path="res://Assets/The DUel RED.png" id="2_ghw46"]
 [ext_resource type="FontFile" uid="uid://b355bgkxcmydg" path="res://Fonts/MinimalPixelFont.ttf" id="3_df05h"]
+[ext_resource type="PackedScene" uid="uid://5brhjconyiaw" path="res://Scenes/fade_transition.tscn" id="4_ghw46"]
 
 [node name="MainMenu" type="Node2D" unique_id=1102872655]
 script = ExtResource("1_8saeu")
@@ -53,6 +54,13 @@ theme_override_fonts/font = ExtResource("3_df05h")
 theme_override_font_sizes/font_size = 56
 text = "EXIT"
 
+[node name="FadeTransition" parent="." unique_id=1545965902 instance=ExtResource("4_ghw46")]
+visible = false
+
+[node name="FadeTimer" type="Timer" parent="FadeTransition" unique_id=1496806725]
+one_shot = true
+
 [connection signal="pressed" from="Button_Manager/Start" to="." method="_on_start_pressed"]
 [connection signal="pressed" from="Button_Manager/Settings" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="Button_Manager/Exit" to="." method="_on_exit_pressed"]
+[connection signal="timeout" from="FadeTransition/FadeTimer" to="." method="_on_fade_timer_timeout"]
